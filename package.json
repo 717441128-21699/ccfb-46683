@@ -1,0 +1,21 @@
+{
+  "name": "jiangbian-ferry-reservation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "江边汽车渡口过渡预约后台：预约计价、航次排船、跳板坡度/水位约束、危化品专班与海事缓冲、大雾停航自动顺延与通知、临时加班、节假日演练",
+  "scripts": {
+    "start": "node src/server.ts",
+    "seed": "node src/seed.ts",
+    "drill": "node src/drill.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}

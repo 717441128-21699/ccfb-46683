@@ -16,3 +16,8 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# 渡口演练运行产物（SQLite 库、输出日志、报告）
+data/
+*.log
+drill-output.txt
